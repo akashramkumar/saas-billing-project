@@ -1,0 +1,14 @@
+.sidebar{
+    background:#0f172a;
+    color:white;
+    min-height:100vh;
+}
+
+.sidebar a{
+    color:white;
+    text-decoration:none;
+}
+
+.sidebar a:hover{
+    background:#2563eb;
+}
